@@ -1,10 +1,10 @@
 {
-  "version": "17.2.32",
-  "versionCode": 275,
+  "version": "17.2.33",
+  "versionCode": 276,
   "apkFile": "SISTEM_ALTA-release.apk",
-  "apkUrl": "https://github.com/konhi-px/SISTEM_ALTA-releases/releases/download/v17.2.32/SISTEM_ALTA-release.apk",
+  "apkUrl": "https://github.com/konhi-px/SISTEM_ALTA-releases/releases/download/v17.2.33/SISTEM_ALTA-release.apk",
   "releaseUrl": "https://github.com/konhi-px/SISTEM_ALTA-releases/releases/latest",
-  "sha256": "f73bc59a870e1df6cd592e826fc09a97c27bfb44b5c2e7f25e6092c0bbf8633c",
+  "sha256": "621cf5a150f2266a444dcee8fdc6c658e92a4fe9a230a68a15eb0644c650dd38",
   "certSha256": "3b90bb9f39f7458b41dabc28cc4c840418ca11aeae23f1fc9e21d9505da46dd0",
-  "updatedAt": "2026-12-29T15:34:12.484Z"
+  "updatedAt": "2026-12-29T16:34:45.974Z"
 }
